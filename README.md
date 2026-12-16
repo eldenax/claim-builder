@@ -1,4 +1,4 @@
-# Claim builder
+# Academic Claim Builder
 
 A Claude Code plugin for academic writing, built for philosophy and the
 humanities. It has three skills:
@@ -16,7 +16,7 @@ they write `[SOURCE NEEDED]`; where something cannot be confirmed, `[CHECK]`.
 
 ```
 /plugin marketplace add eldenax/eldenax-claude-plugins
-/plugin install claim-builder@eldenax
+/plugin install academic-claim-builder@eldenax
 ```
 
 ## Use
