@@ -1,0 +1,10 @@
+{
+  "name": "claim-builder",
+  "displayName": "Claim builder",
+  "version": "0.1.0",
+  "description": "Turn loose claims into precise theses with premises and objections, state a manuscript's contribution as a clear claim, and map every claim in a text to its sources, flagging what is unsupported.",
+  "author": { "name": "eldenax", "url": "https://github.com/eldenax" },
+  "license": "MIT",
+  "repository": "https://github.com/eldenax/claim-builder",
+  "keywords": ["argument", "philosophy", "thesis", "contribution", "citations", "academic writing"]
+}
