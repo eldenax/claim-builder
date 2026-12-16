@@ -1,7 +1,7 @@
 {
   "name": "claim-builder",
   "displayName": "Claim builder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn loose claims into precise theses with premises and objections, state a manuscript's contribution as a clear claim, and map every claim in a text to its sources, flagging what is unsupported.",
   "author": {
     "name": "Åke Elden",

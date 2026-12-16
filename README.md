@@ -29,6 +29,15 @@ Ask in your own words, for example:
 
 Claude replies in the language you write in.
 
+## What this plugin runs and sends
+
+This plugin contains only instructions (three skills written in Markdown). It
+runs no code, installs nothing, starts no servers and sends no data anywhere
+of its own. It works on the text you give Claude in the conversation. If a
+reference-checking tool is already available in your session, the
+`map-claims-to-sources` skill may use it to check that cited works exist, and
+says which ones it checked.
+
 ## License
 
 MIT
